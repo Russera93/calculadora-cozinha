@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-27",
+  "atualizadoEm": "2026-11-28",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -29,17 +29,17 @@
     },
     "fermento em po": {
       "nome": "Fermento em pó",
-      "precoEmbalagem": 6.44,
+      "precoEmbalagem": 5.84,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 4
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 14.4,
+      "precoEmbalagem": 13.95,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 24
+      "produtos": 25
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
@@ -64,14 +64,14 @@
     },
     "azeite": {
       "nome": "Azeite",
-      "precoEmbalagem": 19.9,
+      "precoEmbalagem": 29.9,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "ml",
       "produtos": 3
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 6.96,
+      "precoEmbalagem": 7.99,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
       "produtos": 7
@@ -113,10 +113,10 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.84,
+      "precoEmbalagem": 15.7,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
-      "produtos": 10
+      "produtos": 11
     },
     "chocolate em po": {
       "nome": "Chocolate em pó",
@@ -137,7 +137,7 @@
       "precoEmbalagem": 59,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 15
+      "produtos": 14
     },
     "biscoito maisena": {
       "nome": "Biscoito maisena",
@@ -204,7 +204,7 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 1.99,
+      "precoEmbalagem": 1.83,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -225,10 +225,10 @@
     },
     "azeitona": {
       "nome": "Azeitona",
-      "precoEmbalagem": 11.79,
+      "precoEmbalagem": 11.65,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 30
+      "produtos": 29
     },
     "ervilha": {
       "nome": "Ervilha",
@@ -267,7 +267,7 @@
     },
     "cebola": {
       "nome": "Cebola",
-      "precoEmbalagem": 11.9,
+      "precoEmbalagem": 12.48,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 3
@@ -281,10 +281,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 18.09,
+      "precoEmbalagem": 13.9,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 4
+      "produtos": 5
     }
   }
 }
