@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28",
+  "atualizadoEm": "2026-11-29",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -74,14 +74,14 @@
       "precoEmbalagem": 7.99,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 7
+      "produtos": 9
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.22,
+      "precoEmbalagem": 6.99,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 10
+      "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
