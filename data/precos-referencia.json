@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29",
+  "atualizadoEm": "2026-11-30",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -15,10 +15,10 @@
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
-      "precoEmbalagem": 3.33,
+      "precoEmbalagem": 3.34,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 7
+      "produtos": 6
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
@@ -36,14 +36,14 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 13.95,
+      "precoEmbalagem": 15.42,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 25
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 13.45,
+      "precoEmbalagem": 15.6,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 9
@@ -53,7 +53,7 @@
       "precoEmbalagem": 11.3,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 29
+      "produtos": 31
     },
     "oleo": {
       "nome": "Óleo",
@@ -71,21 +71,21 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.99,
+      "precoEmbalagem": 7.74,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 9
+      "produtos": 7
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.99,
+      "precoEmbalagem": 6.59,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
       "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
-      "precoEmbalagem": 8.85,
+      "precoEmbalagem": 9.5,
       "tamanhoEmbalagem": 395,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -113,17 +113,17 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.7,
+      "precoEmbalagem": 15.95,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 11
     },
     "chocolate em po": {
       "nome": "Chocolate em pó",
-      "precoEmbalagem": 18.95,
+      "precoEmbalagem": 21.35,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 5
+      "produtos": 6
     },
     "granulado": {
       "nome": "Granulado",
@@ -176,7 +176,7 @@
     },
     "fermento biologico seco": {
       "nome": "Fermento biológico seco",
-      "precoEmbalagem": 1.75,
+      "precoEmbalagem": 2.49,
       "tamanhoEmbalagem": 10,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -204,14 +204,14 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 1.83,
+      "precoEmbalagem": 1.95,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
       "produtos": 5
     },
     "tempero pronto": {
       "nome": "Tempero pronto",
-      "precoEmbalagem": 4.99,
+      "precoEmbalagem": 7.35,
       "tamanhoEmbalagem": 60,
       "unidadeEmbalagem": "g",
       "produtos": 14
@@ -225,10 +225,10 @@
     },
     "azeitona": {
       "nome": "Azeitona",
-      "precoEmbalagem": 11.65,
+      "precoEmbalagem": 12.88,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 29
+      "produtos": 28
     },
     "ervilha": {
       "nome": "Ervilha",
@@ -239,17 +239,10 @@
     },
     "peito de frango": {
       "nome": "Peito de frango",
-      "precoEmbalagem": 22.7,
+      "precoEmbalagem": 25.2,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 4
-    },
-    "carne moida": {
-      "nome": "Carne moída",
-      "precoEmbalagem": 71.4,
-      "tamanhoEmbalagem": 1,
-      "unidadeEmbalagem": "kg",
-      "produtos": 2
     },
     "salsicha": {
       "nome": "Salsicha",
@@ -257,13 +250,6 @@
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 5
-    },
-    "cenoura": {
-      "nome": "Cenoura",
-      "precoEmbalagem": 12.07,
-      "tamanhoEmbalagem": 1,
-      "unidadeEmbalagem": "kg",
-      "produtos": 2
     },
     "cebola": {
       "nome": "Cebola",
@@ -278,13 +264,6 @@
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 2
-    },
-    "tomate": {
-      "nome": "Tomate",
-      "precoEmbalagem": 13.9,
-      "tamanhoEmbalagem": 1,
-      "unidadeEmbalagem": "kg",
-      "produtos": 5
     }
   }
 }
