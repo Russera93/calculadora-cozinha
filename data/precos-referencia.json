@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30",
+  "atualizadoEm": "2026-12-02",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -36,17 +36,17 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 15.42,
+      "precoEmbalagem": 15.16,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 25
+      "produtos": 26
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 15.6,
+      "precoEmbalagem": 15.43,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 9
+      "produtos": 8
     },
     "margarina": {
       "nome": "Margarina",
@@ -78,10 +78,10 @@
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.59,
+      "precoEmbalagem": 5.94,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 9
+      "produtos": 10
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -99,24 +99,24 @@
     },
     "leite de coco": {
       "nome": "Leite de coco",
-      "precoEmbalagem": 6.95,
+      "precoEmbalagem": 7.89,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "ml",
       "produtos": 5
     },
     "coco ralado": {
       "nome": "Coco ralado",
-      "precoEmbalagem": 7.73,
+      "precoEmbalagem": 8.98,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 6
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.95,
+      "precoEmbalagem": 15.58,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
-      "produtos": 11
+      "produtos": 10
     },
     "chocolate em po": {
       "nome": "Chocolate em pó",
@@ -183,10 +183,10 @@
     },
     "polvilho azedo": {
       "nome": "Polvilho azedo",
-      "precoEmbalagem": 11.7,
+      "precoEmbalagem": 10.6,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 3
+      "produtos": 4
     },
     "farinha de rosca": {
       "nome": "Farinha de rosca",
@@ -204,7 +204,7 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 1.95,
+      "precoEmbalagem": 2.7,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -225,10 +225,10 @@
     },
     "azeitona": {
       "nome": "Azeitona",
-      "precoEmbalagem": 12.88,
+      "precoEmbalagem": 11.19,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 28
+      "produtos": 29
     },
     "ervilha": {
       "nome": "Ervilha",
@@ -251,6 +251,13 @@
       "unidadeEmbalagem": "kg",
       "produtos": 5
     },
+    "cenoura": {
+      "nome": "Cenoura",
+      "precoEmbalagem": 12.07,
+      "tamanhoEmbalagem": 1,
+      "unidadeEmbalagem": "kg",
+      "produtos": 2
+    },
     "cebola": {
       "nome": "Cebola",
       "precoEmbalagem": 12.48,
@@ -264,6 +271,13 @@
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 2
+    },
+    "tomate": {
+      "nome": "Tomate",
+      "precoEmbalagem": 12.27,
+      "tamanhoEmbalagem": 1,
+      "unidadeEmbalagem": "kg",
+      "produtos": 4
     }
   }
 }
