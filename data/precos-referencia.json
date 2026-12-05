@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04",
+  "atualizadoEm": "2026-12-05",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -36,10 +36,10 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 14.85,
+      "precoEmbalagem": 15.14,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 27
+      "produtos": 28
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
@@ -50,14 +50,14 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 10.2,
+      "precoEmbalagem": 10.65,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 31
+      "produtos": 30
     },
     "oleo": {
       "nome": "Óleo",
-      "precoEmbalagem": 7.95,
+      "precoEmbalagem": 6.85,
       "tamanhoEmbalagem": 900,
       "unidadeEmbalagem": "ml",
       "produtos": 3
@@ -71,17 +71,17 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.75,
+      "precoEmbalagem": 7.99,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 8
+      "produtos": 7
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.57,
+      "precoEmbalagem": 5.15,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 10
+      "produtos": 11
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -124,13 +124,6 @@
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 5
-    },
-    "granulado": {
-      "nome": "Granulado",
-      "precoEmbalagem": 6.79,
-      "tamanhoEmbalagem": 150,
-      "unidadeEmbalagem": "g",
-      "produtos": 3
     },
     "mel": {
       "nome": "Mel",
@@ -183,10 +176,10 @@
     },
     "polvilho azedo": {
       "nome": "Polvilho azedo",
-      "precoEmbalagem": 10.6,
+      "precoEmbalagem": 9.5,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 4
+      "produtos": 3
     },
     "farinha de rosca": {
       "nome": "Farinha de rosca",
@@ -204,7 +197,7 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 2.7,
+      "precoEmbalagem": 2.52,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -274,10 +267,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 13.9,
+      "precoEmbalagem": 19.85,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 5
+      "produtos": 2
     }
   }
 }
