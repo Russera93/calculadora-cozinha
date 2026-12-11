@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-11",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -8,10 +8,10 @@
   "precos": {
     "acucar": {
       "nome": "Açúcar",
-      "precoEmbalagem": 3.65,
+      "precoEmbalagem": 3.72,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 3
+      "produtos": 2
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
@@ -22,14 +22,14 @@
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
-      "precoEmbalagem": 5.3,
+      "precoEmbalagem": 4.97,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 8
     },
     "fermento em po": {
       "nome": "Fermento em pó",
-      "precoEmbalagem": 5.84,
+      "precoEmbalagem": 6.44,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 4
@@ -50,14 +50,14 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.6,
+      "precoEmbalagem": 11.75,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
       "produtos": 29
     },
     "oleo": {
       "nome": "Óleo",
-      "precoEmbalagem": 7.69,
+      "precoEmbalagem": 7.95,
       "tamanhoEmbalagem": 900,
       "unidadeEmbalagem": "ml",
       "produtos": 3
@@ -71,17 +71,17 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.87,
+      "precoEmbalagem": 7.74,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 6
+      "produtos": 5
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.02,
+      "precoEmbalagem": 5.45,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 10
+      "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -127,10 +127,10 @@
     },
     "mel": {
       "nome": "Mel",
-      "precoEmbalagem": 62,
+      "precoEmbalagem": 65,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 12
+      "produtos": 11
     },
     "biscoito maisena": {
       "nome": "Biscoito maisena",
@@ -169,7 +169,7 @@
     },
     "fermento biologico seco": {
       "nome": "Fermento biológico seco",
-      "precoEmbalagem": 1.75,
+      "precoEmbalagem": 1.39,
       "tamanhoEmbalagem": 10,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -197,7 +197,7 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 2.52,
+      "precoEmbalagem": 2.8,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -218,14 +218,14 @@
     },
     "azeitona": {
       "nome": "Azeitona",
-      "precoEmbalagem": 11.38,
+      "precoEmbalagem": 10.99,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 28
+      "produtos": 30
     },
     "ervilha": {
       "nome": "Ervilha",
-      "precoEmbalagem": 4.22,
+      "precoEmbalagem": 4.11,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 4
@@ -236,6 +236,13 @@
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 4
+    },
+    "carne moida": {
+      "nome": "Carne moída",
+      "precoEmbalagem": 76.4,
+      "tamanhoEmbalagem": 1,
+      "unidadeEmbalagem": "kg",
+      "produtos": 2
     },
     "salsicha": {
       "nome": "Salsicha",
@@ -267,10 +274,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 13.9,
+      "precoEmbalagem": 16.52,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 5
+      "produtos": 4
     }
   }
 }
