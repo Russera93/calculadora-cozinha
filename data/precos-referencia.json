@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11",
+  "atualizadoEm": "2026-12-12",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -36,17 +36,17 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 15.42,
+      "precoEmbalagem": 14.23,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 25
+      "produtos": 24
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 15.95,
+      "precoEmbalagem": 14.77,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 9
+      "produtos": 10
     },
     "margarina": {
       "nome": "Margarina",
@@ -64,28 +64,28 @@
     },
     "azeite": {
       "nome": "Azeite",
-      "precoEmbalagem": 29.9,
+      "precoEmbalagem": 26.95,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "ml",
       "produtos": 3
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.74,
+      "precoEmbalagem": 7.2,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 5
+      "produtos": 6
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 5.45,
+      "precoEmbalagem": 6.02,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 9
+      "produtos": 10
     },
     "leite condensado": {
       "nome": "Leite condensado",
-      "precoEmbalagem": 9.5,
+      "precoEmbalagem": 9.32,
       "tamanhoEmbalagem": 395,
       "unidadeEmbalagem": "g",
       "produtos": 4
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.95,
+      "precoEmbalagem": 15.2,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 11
@@ -260,7 +260,7 @@
     },
     "cebola": {
       "nome": "Cebola",
-      "precoEmbalagem": 11.9,
+      "precoEmbalagem": 12.48,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 3
@@ -274,10 +274,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 16.52,
+      "precoEmbalagem": 13.9,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 4
+      "produtos": 5
     }
   }
 }
