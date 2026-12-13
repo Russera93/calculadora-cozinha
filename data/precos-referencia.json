@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12",
+  "atualizadoEm": "2026-12-13",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.2,
+      "precoEmbalagem": 15.18,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 11
@@ -225,7 +225,7 @@
     },
     "ervilha": {
       "nome": "Ervilha",
-      "precoEmbalagem": 4.11,
+      "precoEmbalagem": 3.75,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 4
