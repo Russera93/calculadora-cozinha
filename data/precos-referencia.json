@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13",
+  "atualizadoEm": "2026-12-14",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -8,7 +8,7 @@
   "precos": {
     "acucar": {
       "nome": "Açúcar",
-      "precoEmbalagem": 3.72,
+      "precoEmbalagem": 3.87,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 2
@@ -22,10 +22,10 @@
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
-      "precoEmbalagem": 4.97,
+      "precoEmbalagem": 4.99,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 8
+      "produtos": 7
     },
     "fermento em po": {
       "nome": "Fermento em pó",
@@ -50,10 +50,10 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.75,
+      "precoEmbalagem": 11.4,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 29
+      "produtos": 31
     },
     "oleo": {
       "nome": "Óleo",
@@ -71,17 +71,17 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.2,
+      "precoEmbalagem": 7.74,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
       "produtos": 6
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.02,
+      "precoEmbalagem": 5.45,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 10
+      "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -271,13 +271,6 @@
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 3
-    },
-    "tomate": {
-      "nome": "Tomate",
-      "precoEmbalagem": 13.9,
-      "tamanhoEmbalagem": 1,
-      "unidadeEmbalagem": "kg",
-      "produtos": 5
     }
   }
 }
