@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15",
+  "atualizadoEm": "2026-12-16",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -50,10 +50,10 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.83,
+      "precoEmbalagem": 11.9,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 30
+      "produtos": 29
     },
     "oleo": {
       "nome": "Óleo",
@@ -67,14 +67,14 @@
       "precoEmbalagem": 7.17,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 6
+      "produtos": 7
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 5.22,
+      "precoEmbalagem": 6.57,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 8
+      "produtos": 10
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -274,10 +274,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 13.9,
+      "precoEmbalagem": 12.27,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 5
+      "produtos": 4
     }
   }
 }
