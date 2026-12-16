@@ -43,17 +43,17 @@
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 15.25,
+      "precoEmbalagem": 15.6,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 10
+      "produtos": 9
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.9,
+      "precoEmbalagem": 11.53,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 29
+      "produtos": 32
     },
     "oleo": {
       "nome": "Óleo",
@@ -62,16 +62,23 @@
       "unidadeEmbalagem": "ml",
       "produtos": 3
     },
+    "azeite": {
+      "nome": "Azeite",
+      "precoEmbalagem": 22.98,
+      "tamanhoEmbalagem": 500,
+      "unidadeEmbalagem": "ml",
+      "produtos": 2
+    },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.17,
+      "precoEmbalagem": 7.99,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
       "produtos": 7
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.57,
+      "precoEmbalagem": 6.02,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
       "produtos": 10
@@ -106,10 +113,10 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.2,
+      "precoEmbalagem": 16.02,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
-      "produtos": 11
+      "produtos": 12
     },
     "chocolate em po": {
       "nome": "Chocolate em pó",
@@ -127,10 +134,10 @@
     },
     "mel": {
       "nome": "Mel",
-      "precoEmbalagem": 65.67,
+      "precoEmbalagem": 65.34,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 11
+      "produtos": 10
     },
     "biscoito maisena": {
       "nome": "Biscoito maisena",
@@ -204,7 +211,7 @@
     },
     "tempero pronto": {
       "nome": "Tempero pronto",
-      "precoEmbalagem": 7.35,
+      "precoEmbalagem": 5.49,
       "tamanhoEmbalagem": 60,
       "unidadeEmbalagem": "g",
       "produtos": 15
@@ -218,10 +225,10 @@
     },
     "azeitona": {
       "nome": "Azeitona",
-      "precoEmbalagem": 10.99,
+      "precoEmbalagem": 12.09,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 30
+      "produtos": 28
     },
     "ervilha": {
       "nome": "Ervilha",
