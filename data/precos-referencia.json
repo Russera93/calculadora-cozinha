@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16",
+  "atualizadoEm": "2026-12-17",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -8,7 +8,7 @@
   "precos": {
     "acucar": {
       "nome": "Açúcar",
-      "precoEmbalagem": 4.07,
+      "precoEmbalagem": 3.72,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 2
@@ -50,10 +50,10 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.53,
+      "precoEmbalagem": 11.83,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 32
+      "produtos": 30
     },
     "oleo": {
       "nome": "Óleo",
@@ -78,10 +78,10 @@
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.02,
+      "precoEmbalagem": 7.69,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 10
+      "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -176,7 +176,7 @@
     },
     "fermento biologico seco": {
       "nome": "Fermento biológico seco",
-      "precoEmbalagem": 1.75,
+      "precoEmbalagem": 1.39,
       "tamanhoEmbalagem": 10,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -225,14 +225,14 @@
     },
     "azeitona": {
       "nome": "Azeitona",
-      "precoEmbalagem": 12.09,
+      "precoEmbalagem": 10.99,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 28
+      "produtos": 30
     },
     "ervilha": {
       "nome": "Ervilha",
-      "precoEmbalagem": 3.87,
+      "precoEmbalagem": 3.75,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 4
