@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17",
+  "atualizadoEm": "2026-12-18",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -36,14 +36,14 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 14.9,
+      "precoEmbalagem": 13.95,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 25
+      "produtos": 23
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 15.6,
+      "precoEmbalagem": 13.95,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 9
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 16.02,
+      "precoEmbalagem": 14.29,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 12
@@ -134,10 +134,10 @@
     },
     "mel": {
       "nome": "Mel",
-      "precoEmbalagem": 65.34,
+      "precoEmbalagem": 59,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 10
+      "produtos": 15
     },
     "biscoito maisena": {
       "nome": "Biscoito maisena",
