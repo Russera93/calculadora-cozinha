@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18",
+  "atualizadoEm": "2026-12-19",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -15,17 +15,17 @@
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
-      "precoEmbalagem": 3.33,
+      "precoEmbalagem": 3.36,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 7
+      "produtos": 6
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
-      "precoEmbalagem": 5.65,
+      "precoEmbalagem": 5.3,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 7
+      "produtos": 6
     },
     "fermento em po": {
       "nome": "Fermento em pó",
@@ -50,14 +50,14 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.83,
+      "precoEmbalagem": 11.9,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 30
+      "produtos": 29
     },
     "oleo": {
       "nome": "Óleo",
-      "precoEmbalagem": 7.95,
+      "precoEmbalagem": 6.95,
       "tamanhoEmbalagem": 900,
       "unidadeEmbalagem": "ml",
       "produtos": 3
@@ -92,7 +92,7 @@
     },
     "creme de leite": {
       "nome": "Creme de leite",
-      "precoEmbalagem": 5.22,
+      "precoEmbalagem": 5.42,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 4
@@ -228,7 +228,7 @@
       "precoEmbalagem": 10.99,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 30
+      "produtos": 29
     },
     "ervilha": {
       "nome": "Ervilha",
@@ -260,10 +260,10 @@
     },
     "cenoura": {
       "nome": "Cenoura",
-      "precoEmbalagem": 9.15,
+      "precoEmbalagem": 7.05,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 3
+      "produtos": 2
     },
     "cebola": {
       "nome": "Cebola",
@@ -281,10 +281,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 12.27,
+      "precoEmbalagem": 13.9,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 4
+      "produtos": 5
     }
   }
 }
