@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19",
+  "atualizadoEm": "2026-12-20",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -50,14 +50,14 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.9,
+      "precoEmbalagem": 11.83,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 29
+      "produtos": 30
     },
     "oleo": {
       "nome": "Óleo",
-      "precoEmbalagem": 6.95,
+      "precoEmbalagem": 7.95,
       "tamanhoEmbalagem": 900,
       "unidadeEmbalagem": "ml",
       "produtos": 3
@@ -78,10 +78,10 @@
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 7.69,
+      "precoEmbalagem": 6.57,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 9
+      "produtos": 8
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -124,13 +124,6 @@
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 5
-    },
-    "granulado": {
-      "nome": "Granulado",
-      "precoEmbalagem": 7.52,
-      "tamanhoEmbalagem": 150,
-      "unidadeEmbalagem": "g",
-      "produtos": 2
     },
     "mel": {
       "nome": "Mel",
@@ -216,13 +209,6 @@
       "unidadeEmbalagem": "g",
       "produtos": 15
     },
-    "pimenta-do-reino": {
-      "nome": "Pimenta-do-reino",
-      "precoEmbalagem": 17.19,
-      "tamanhoEmbalagem": 50,
-      "unidadeEmbalagem": "g",
-      "produtos": 7
-    },
     "azeitona": {
       "nome": "Azeitona",
       "precoEmbalagem": 10.99,
@@ -281,10 +267,17 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 13.9,
+      "precoEmbalagem": 12.27,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 5
+      "produtos": 4
+    },
+    "pimenta-do-reino": {
+      "nome": "Pimenta-do-reino",
+      "precoEmbalagem": 17.19,
+      "tamanhoEmbalagem": 50,
+      "unidadeEmbalagem": "g",
+      "produtos": 7
     }
   }
 }
