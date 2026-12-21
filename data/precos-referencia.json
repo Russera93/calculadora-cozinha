@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20",
+  "atualizadoEm": "2026-12-21",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -8,14 +8,14 @@
   "precos": {
     "acucar": {
       "nome": "Açúcar",
-      "precoEmbalagem": 3.72,
+      "precoEmbalagem": 3.65,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 2
+      "produtos": 3
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
-      "precoEmbalagem": 3.36,
+      "precoEmbalagem": 3.31,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 6
@@ -29,31 +29,31 @@
     },
     "fermento em po": {
       "nome": "Fermento em pó",
-      "precoEmbalagem": 6.44,
+      "precoEmbalagem": 5.84,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 4
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 13.95,
+      "precoEmbalagem": 15.16,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 23
+      "produtos": 26
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 13.95,
+      "precoEmbalagem": 15.6,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 9
+      "produtos": 7
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.83,
+      "precoEmbalagem": 11.3,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 30
+      "produtos": 33
     },
     "oleo": {
       "nome": "Óleo",
@@ -71,17 +71,17 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.99,
+      "precoEmbalagem": 7.9,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
       "produtos": 7
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 6.57,
+      "precoEmbalagem": 5.45,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 8
+      "produtos": 7
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 14.29,
+      "precoEmbalagem": 16.02,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 12
@@ -169,7 +169,7 @@
     },
     "fermento biologico seco": {
       "nome": "Fermento biológico seco",
-      "precoEmbalagem": 1.39,
+      "precoEmbalagem": 1.75,
       "tamanhoEmbalagem": 10,
       "unidadeEmbalagem": "g",
       "produtos": 5
@@ -209,6 +209,13 @@
       "unidadeEmbalagem": "g",
       "produtos": 15
     },
+    "pimenta-do-reino": {
+      "nome": "Pimenta-do-reino",
+      "precoEmbalagem": 17.19,
+      "tamanhoEmbalagem": 50,
+      "unidadeEmbalagem": "g",
+      "produtos": 7
+    },
     "azeitona": {
       "nome": "Azeitona",
       "precoEmbalagem": 10.99,
@@ -218,14 +225,14 @@
     },
     "ervilha": {
       "nome": "Ervilha",
-      "precoEmbalagem": 3.75,
+      "precoEmbalagem": 3.87,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
       "produtos": 4
     },
     "peito de frango": {
       "nome": "Peito de frango",
-      "precoEmbalagem": 25.2,
+      "precoEmbalagem": 24.7,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 4
@@ -246,7 +253,7 @@
     },
     "cenoura": {
       "nome": "Cenoura",
-      "precoEmbalagem": 7.05,
+      "precoEmbalagem": 7.23,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
       "produtos": 2
@@ -267,17 +274,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 12.27,
+      "precoEmbalagem": 10.63,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 4
-    },
-    "pimenta-do-reino": {
-      "nome": "Pimenta-do-reino",
-      "precoEmbalagem": 17.19,
-      "tamanhoEmbalagem": 50,
-      "unidadeEmbalagem": "g",
-      "produtos": 7
+      "produtos": 2
     }
   }
 }
