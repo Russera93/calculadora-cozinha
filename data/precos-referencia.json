@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23",
+  "atualizadoEm": "2026-12-24",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -15,10 +15,10 @@
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
-      "precoEmbalagem": 3.36,
+      "precoEmbalagem": 3.34,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 6
+      "produtos": 4
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
@@ -36,24 +36,24 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 15.6,
+      "precoEmbalagem": 15.14,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 27
+      "produtos": 26
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 15.6,
+      "precoEmbalagem": 12.8,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 5
+      "produtos": 6
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.93,
+      "precoEmbalagem": 11.95,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 32
+      "produtos": 31
     },
     "oleo": {
       "nome": "Óleo",
@@ -71,17 +71,17 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 8.34,
+      "precoEmbalagem": 7.99,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 7
+      "produtos": 5
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 5.45,
+      "precoEmbalagem": 7.69,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 7
+      "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.45,
+      "precoEmbalagem": 14.29,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 12
@@ -197,10 +197,10 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 2.8,
+      "precoEmbalagem": 2.73,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
-      "produtos": 5
+      "produtos": 4
     },
     "tempero pronto": {
       "nome": "Tempero pronto",
@@ -253,10 +253,10 @@
     },
     "cenoura": {
       "nome": "Cenoura",
-      "precoEmbalagem": 9.15,
+      "precoEmbalagem": 12.83,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 3
+      "produtos": 2
     },
     "cebola": {
       "nome": "Cebola",
@@ -274,10 +274,10 @@
     },
     "tomate": {
       "nome": "Tomate",
-      "precoEmbalagem": 12.27,
+      "precoEmbalagem": 10.63,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 4
+      "produtos": 2
     }
   }
 }
