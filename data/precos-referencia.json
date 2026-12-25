@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24",
+  "atualizadoEm": "2026-12-25",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -71,10 +71,10 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.99,
+      "precoEmbalagem": 8.16,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 5
+      "produtos": 6
     },
     "leite": {
       "nome": "Leite",
@@ -85,7 +85,7 @@
     },
     "leite condensado": {
       "nome": "Leite condensado",
-      "precoEmbalagem": 9.32,
+      "precoEmbalagem": 9.5,
       "tamanhoEmbalagem": 395,
       "unidadeEmbalagem": "g",
       "produtos": 4
@@ -120,10 +120,10 @@
     },
     "chocolate em po": {
       "nome": "Chocolate em pó",
-      "precoEmbalagem": 18.95,
+      "precoEmbalagem": 17.65,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 5
+      "produtos": 4
     },
     "mel": {
       "nome": "Mel",
@@ -155,10 +155,10 @@
     },
     "noz-moscada": {
       "nome": "Noz-moscada",
-      "precoEmbalagem": 8.56,
+      "precoEmbalagem": 8.33,
       "tamanhoEmbalagem": 10,
       "unidadeEmbalagem": "g",
-      "produtos": 4
+      "produtos": 3
     },
     "gergelim": {
       "nome": "Gergelim",
@@ -253,10 +253,10 @@
     },
     "cenoura": {
       "nome": "Cenoura",
-      "precoEmbalagem": 12.83,
+      "precoEmbalagem": 9.15,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 2
+      "produtos": 3
     },
     "cebola": {
       "nome": "Cebola",
@@ -277,7 +277,7 @@
       "precoEmbalagem": 10.63,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 2
+      "produtos": 3
     }
   }
 }
