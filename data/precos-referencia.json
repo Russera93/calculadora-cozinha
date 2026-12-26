@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25",
+  "atualizadoEm": "2026-12-26",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -71,10 +71,10 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 8.16,
+      "precoEmbalagem": 8.34,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 6
+      "produtos": 7
     },
     "leite": {
       "nome": "Leite",
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 14.29,
+      "precoEmbalagem": 14.79,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 12
@@ -270,13 +270,6 @@
       "precoEmbalagem": 5.96,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 3
-    },
-    "tomate": {
-      "nome": "Tomate",
-      "precoEmbalagem": 10.63,
-      "tamanhoEmbalagem": 1,
-      "unidadeEmbalagem": "kg",
       "produtos": 3
     }
   }
