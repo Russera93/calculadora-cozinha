@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26",
+  "atualizadoEm": "2026-12-27",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -50,10 +50,10 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.95,
+      "precoEmbalagem": 11.93,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 31
+      "produtos": 30
     },
     "oleo": {
       "nome": "Óleo",
@@ -74,7 +74,7 @@
       "precoEmbalagem": 8.34,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 7
+      "produtos": 6
     },
     "leite": {
       "nome": "Leite",
