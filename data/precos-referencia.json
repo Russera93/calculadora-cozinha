@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29",
+  "atualizadoEm": "2026-12-30",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -15,10 +15,10 @@
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
-      "precoEmbalagem": 3.49,
+      "precoEmbalagem": 3.44,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 3
+      "produtos": 6
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
@@ -39,7 +39,7 @@
       "precoEmbalagem": 15.51,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 26
+      "produtos": 24
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
@@ -50,10 +50,10 @@
     },
     "margarina": {
       "nome": "Margarina",
-      "precoEmbalagem": 11.93,
+      "precoEmbalagem": 11.9,
       "tamanhoEmbalagem": 500,
       "unidadeEmbalagem": "g",
-      "produtos": 32
+      "produtos": 33
     },
     "oleo": {
       "nome": "Óleo",
@@ -78,10 +78,10 @@
     },
     "leite": {
       "nome": "Leite",
-      "precoEmbalagem": 8.17,
+      "precoEmbalagem": 7.69,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "l",
-      "produtos": 6
+      "produtos": 9
     },
     "leite condensado": {
       "nome": "Leite condensado",
@@ -99,10 +99,10 @@
     },
     "leite de coco": {
       "nome": "Leite de coco",
-      "precoEmbalagem": 7.89,
+      "precoEmbalagem": 7.42,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "ml",
-      "produtos": 5
+      "produtos": 4
     },
     "coco ralado": {
       "nome": "Coco ralado",
@@ -113,7 +113,7 @@
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
-      "precoEmbalagem": 15.19,
+      "precoEmbalagem": 15.49,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
       "produtos": 12
@@ -139,13 +139,6 @@
       "unidadeEmbalagem": "g",
       "produtos": 2
     },
-    "fuba": {
-      "nome": "Fubá",
-      "precoEmbalagem": 7.9,
-      "tamanhoEmbalagem": 1,
-      "unidadeEmbalagem": "kg",
-      "produtos": 5
-    },
     "cravo": {
       "nome": "Cravo",
       "precoEmbalagem": 5.75,
@@ -162,10 +155,10 @@
     },
     "gergelim": {
       "nome": "Gergelim",
-      "precoEmbalagem": 15.95,
+      "precoEmbalagem": 13.45,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
-      "produtos": 6
+      "produtos": 7
     },
     "fermento biologico seco": {
       "nome": "Fermento biológico seco",
@@ -253,10 +246,10 @@
     },
     "cenoura": {
       "nome": "Cenoura",
-      "precoEmbalagem": 8.95,
+      "precoEmbalagem": 9.99,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 2
+      "produtos": 3
     },
     "cebola": {
       "nome": "Cebola",
@@ -267,17 +260,17 @@
     },
     "alho": {
       "nome": "Alho",
-      "precoEmbalagem": 5.96,
+      "precoEmbalagem": 7.77,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 3
+      "produtos": 2
     },
-    "tomate": {
-      "nome": "Tomate",
-      "precoEmbalagem": 11.94,
+    "fuba": {
+      "nome": "Fubá",
+      "precoEmbalagem": 7.9,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 4
+      "produtos": 5
     }
   }
 }
