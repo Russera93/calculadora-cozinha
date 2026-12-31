@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30",
+  "atualizadoEm": "2026-12-31",
   "fonte": {
     "nome": "Savegnago",
     "regiao": "interior de SP",
@@ -15,10 +15,10 @@
     },
     "acucar cristal": {
       "nome": "Açúcar cristal",
-      "precoEmbalagem": 3.44,
+      "precoEmbalagem": 3.49,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 6
+      "produtos": 7
     },
     "farinha de trigo": {
       "nome": "Farinha de trigo",
@@ -36,17 +36,17 @@
     },
     "manteiga": {
       "nome": "Manteiga",
-      "precoEmbalagem": 15.51,
+      "precoEmbalagem": 15.42,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 24
+      "produtos": 25
     },
     "manteiga sem sal": {
       "nome": "Manteiga sem sal",
-      "precoEmbalagem": 15.6,
+      "precoEmbalagem": 15.77,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 7
+      "produtos": 6
     },
     "margarina": {
       "nome": "Margarina",
@@ -71,10 +71,10 @@
     },
     "ovos": {
       "nome": "Ovos",
-      "precoEmbalagem": 7.79,
+      "precoEmbalagem": 7.8,
       "tamanhoEmbalagem": 12,
       "unidadeEmbalagem": "unidade",
-      "produtos": 5
+      "produtos": 6
     },
     "leite": {
       "nome": "Leite",
@@ -99,17 +99,17 @@
     },
     "leite de coco": {
       "nome": "Leite de coco",
-      "precoEmbalagem": 7.42,
+      "precoEmbalagem": 6.95,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "ml",
-      "produtos": 4
+      "produtos": 3
     },
     "coco ralado": {
       "nome": "Coco ralado",
-      "precoEmbalagem": 8.98,
+      "precoEmbalagem": 8.45,
       "tamanhoEmbalagem": 100,
       "unidadeEmbalagem": "g",
-      "produtos": 6
+      "produtos": 5
     },
     "queijo ralado": {
       "nome": "Queijo ralado",
@@ -139,12 +139,19 @@
       "unidadeEmbalagem": "g",
       "produtos": 2
     },
+    "fuba": {
+      "nome": "Fubá",
+      "precoEmbalagem": 7.83,
+      "tamanhoEmbalagem": 1,
+      "unidadeEmbalagem": "kg",
+      "produtos": 4
+    },
     "cravo": {
       "nome": "Cravo",
-      "precoEmbalagem": 5.75,
+      "precoEmbalagem": 5.85,
       "tamanhoEmbalagem": 10,
       "unidadeEmbalagem": "g",
-      "produtos": 2
+      "produtos": 3
     },
     "noz-moscada": {
       "nome": "Noz-moscada",
@@ -190,7 +197,7 @@
     },
     "caldo de galinha": {
       "nome": "Caldo de galinha",
-      "precoEmbalagem": 2.85,
+      "precoEmbalagem": 2.73,
       "tamanhoEmbalagem": 57,
       "unidadeEmbalagem": "g",
       "produtos": 4
@@ -260,17 +267,17 @@
     },
     "alho": {
       "nome": "Alho",
-      "precoEmbalagem": 7.77,
+      "precoEmbalagem": 5.96,
       "tamanhoEmbalagem": 200,
       "unidadeEmbalagem": "g",
-      "produtos": 2
+      "produtos": 3
     },
-    "fuba": {
-      "nome": "Fubá",
-      "precoEmbalagem": 7.9,
+    "tomate": {
+      "nome": "Tomate",
+      "precoEmbalagem": 9.97,
       "tamanhoEmbalagem": 1,
       "unidadeEmbalagem": "kg",
-      "produtos": 5
+      "produtos": 3
     }
   }
 }
